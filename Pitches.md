@@ -4,7 +4,7 @@ This approach is inspired by [Shape Up](https://basecamp.com/shapeup), along wit
 
 ## Big Picture Portfolio
 
-### Creator Canvas
+### Creator canvas
 
 Here's a high-level view of the business idea. Below are more details on the problem, solution, and approach.
 
@@ -67,3 +67,29 @@ _Anything specifically excluded from the concept: functionality or use cases we 
 Part of the benefit of this app idea is that it's actually better for most investors to "set it and forget it." Figure out a stance you're comfortable with and don't fiddle with things unless something changes dramatically that affects your situation. That means we're not focused on anything relating to syncing or short-term updates/notifications.
 
 ## Mindful Email Composer
+
+### Creator canvas
+
+![Mindful_email_composer_canvas](https://user-images.githubusercontent.com/5177337/140656366-e5e16588-c6e0-452b-9db6-4cbf1e3421f9.jpg)
+
+### Problem
+
+Emails are hard to do well, and current clients do almost nothing to help. Sometimes there's not enough information to know what to do with them, but more frequently, they're long-winded without a clear call-to-action. So people waste time trying to figure out if they're important. Or they get overloaded and just ignore them altogether.
+
+The Basecamp team made great strides recently with the release of the [HEY! email service](https://www.hey.com/). They included some really innovative features that make you rethink email, but when it comes to composing the actual content, it's pretty similar to existing clients: a blank slate with no guidance on what makes a good email.
+
+### Appetite
+
+I will focus on producing a solution during the Makerpad No-Code Fundamentals course, which ends on 12/16/2021.
+
+### Solution
+
+To address this issue, people need a more guided experience to composing emails. They should be prompted to think about things like who needs to be included on it, what action do you want them to take, and what information they need to take that action. This guided experience can take the form of a "wizard" where each prompt is provided separately, along with guidance on what to include for that prompt. With all the content needed, the app will then format the actual email and open it for sending in the composer's client of choice.
+
+### Rabbit holes
+
+This app is essentially a form that captures content and re-packages it. Focus on what is needed to result in a clear, concise email.
+
+### No-gos
+
+The intention at this time is not to actually send emails from this app or integrate directly with email clients.
