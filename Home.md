@@ -5,5 +5,6 @@
 I'll continue to expand on this as we proceed, but here's what you'll find here for now:
 - List of [ideas](https://github.com/pglevy/mpnc4/wiki/Ideas) I'm considering for projects
 - [Pitches](https://github.com/pglevy/mpnc4/wiki/Pitches) for some of those ideas, including a "creator canvas" for summarizing at a high-level
-- A place to iterate on and reference [copy](https://github.com/pglevy/mpnc4/wiki/Copy)
+- Assignment and other activities I'm tracking as [projects](https://github.com/pglevy/mpnc4/projects)
 - [Discussions](https://github.com/pglevy/mpnc4/discussions) for sharing thoughts and work-in-progress
+- A place to iterate on and reference [copy](https://github.com/pglevy/mpnc4/wiki/Copy)
