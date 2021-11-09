@@ -4,7 +4,18 @@ This is where I'll iterate and reference copy ideas so I have it all in one plac
 Head of Design @Bixal in #civictech. Raising entrepreneurs. Investor @gumroad. Geeking out on @GitHub, #markdown, and #rapidwebprototyping. #fintwit follower.
 
 ## Pinned tweet
-Coming soon…
+Follow along as I #buildinpublic for the @makerpad No-Code Fundamentals course #mpnc4.
+
+I'll be tracking everything here in @github (https://github.com/pglevy/mpnc4/wiki), including:
+
+💡 Ideas
+🗣 Pitches
+🏗 Projects
+🤔 Reflections
+
+Any of these sound interesting?
+https://github.com/pglevy/mpnc4/wiki/Ideas
+
 
 ## Slack posts
 Hey #mpnc4! After some soul-searching this weekend, I decided to go with GitHub as my platform to #buildinpublic. (I also like the phrase Ben used in the live session the other day... Maybe we can start using #dirtymiddle to describe this approach?) Anyway, I've started capturing some ideas, pitches, reflections, and other content there. [Check it out if you're interested](https://github.com/pglevy/mpnc4/wiki). As you'll see, there's _no code_ in my repo!
