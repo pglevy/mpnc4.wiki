@@ -16,6 +16,17 @@ I'll be tracking everything here in @github (https://github.com/pglevy/mpnc4/wik
 Any of these sound interesting?
 https://github.com/pglevy/mpnc4/wiki/Ideas
 
+## Other tweets
+
+This week, I'm going to build a landing page for my investment portfolio tracker app idea. #mpnc4 
+
+🗣 Pitch: https://tinyurl.com/t5c2uaxc
+
+🧙‍♂️ Guidance from Julian: https://tinyurl.com/4u4vrsvr
+
+📝 Messaging exercise: https://github.com/pglevy/mpnc4/projects/2
+
+🕸 Webflow template: https://big-picture-portfolio.webflow.io/
 
 ## Slack posts
 Hey #mpnc4! After some soul-searching this weekend, I decided to go with GitHub as my platform to #buildinpublic. (I also like the phrase Ben used in the live session the other day... Maybe we can start using #dirtymiddle to describe this approach?) Anyway, I've started capturing some ideas, pitches, reflections, and other content there. [Check it out if you're interested](https://github.com/pglevy/mpnc4/wiki). As you'll see, there's _no code_ in my repo!
