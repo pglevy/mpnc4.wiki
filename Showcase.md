@@ -7,3 +7,11 @@
 * Created zap to send email submissions to Google Sheet.
 * [Published to Webflow](https://big-picture-portfolio.webflow.io/).
 
+### Power-up
+* Goal: Create a membership-based organization in GitHub to start building community around _GitHub for No-Coders_.
+* Created org in GitHub.
+* Created membership product in Gumroad.
+* Tried using [one-click Heroku app](https://github.com/thundergolfer/automated-github-organization-invites) to auto-generate org invites after people sign up for membership and enter their GitHub username, but this didn't work (internal server error).
+* Used Google Form instead, which requires sending invites manually.
+* [Published product page in Gumroad](https://philiplevy.gumroad.com/l/githubfornocoders).
+
