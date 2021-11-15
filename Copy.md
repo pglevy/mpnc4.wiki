@@ -28,6 +28,22 @@ This week, I'm going to build a landing page for my investment portfolio tracker
 
 🕸 Webflow template: https://big-picture-portfolio.webflow.io/
 
+***
+
+Over the weekend, I started exploring some value-providing automations with @zapier for the @makerpad #nocode course #mpnc4.
+
+💌 First is a zap that prototypes a guided composition experience to encourage better email etiquette (Site: https://tinyurl.com/2xs6p3zd). Uses Google Forms to capture and then compile a draft email (Zap: https://tinyurl.com/kz97kd2n).
+
+…
+
+Started exploring automations with @zapier for the @makerpad #nocode course #mpnc4.
+
+💌 First up is a guided composition experience to encourage better email etiquette (Site: https://tinyurl.com/2xs6p3zd). Uses Google Forms to capture and draft email (Zap: https://tinyurl.com/kz97kd2n).
+
+…
+
+⚡️ Next up is a zap that uses a Google Form to create GitHub issues so people can send feedback without creating an account (Zap: https://tinyurl.com/ae48tbk).
+
 ## Slack posts
 Hey #mpnc4! After some soul-searching this weekend, I decided to go with GitHub as my platform to #buildinpublic. (I also like the phrase Ben used in the live session the other day... Maybe we can start using #dirtymiddle to describe this approach?) Anyway, I've started capturing some ideas, pitches, reflections, and other content there. [Check it out if you're interested](https://github.com/pglevy/mpnc4/wiki). As you'll see, there's _no code_ in my repo!
 
