@@ -46,3 +46,22 @@ Hey #mpnc4! After some soul-searching this weekend, I decided to go with GitHub 
 ### (Repeat CTA)
 
 ### (Footer)
+
+## Google Form to GitHub Issue automation
+
+(These template lists are inspired by the default examples of GitHub Issue Templates.)
+
+### Bug report
+
+- Describe: clear and concise description (title)
+- Steps to reproduce
+- Expected behavior
+- Screenshots (attachments?)
+- Device (type and OS)
+- Additional context
+
+### Feature request
+- Problem you are trying to solve
+- Describe solution
+- Alternatives you've considered
+- Additional context
