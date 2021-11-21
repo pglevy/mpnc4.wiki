@@ -46,7 +46,7 @@ I did a few projects for this assignment. Since there may be limitations because
   * Because the second zap is multi-step, it can't be turned on or shared with a free account.
   * Initially I was manually entering the range for picking a random number to grab a tweet from the database. I automated this by setting up a "count" field in the database and using a step in the zap to grab that number to use in setting the range to pick the random number from. (Hat tip to [@joshkimber](https://twitter.com/joshkimber) for a comment that helped me figure this out.)
 
-[**Watch the Inspirational Tweets demo on Loom**]()
+[**Watch the Inspirational Tweets demo on Loom**](https://www.loom.com/share/465a2da144d04217bd19a89f98e0dcbe)
 
 ## Assignment 1: Landing page
 
