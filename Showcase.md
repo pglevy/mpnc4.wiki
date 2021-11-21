@@ -44,7 +44,7 @@ I did a few projects for this assignment. Since there may be limitations because
 * Approach: Use one [zap to create records in Airtable for liked tweets](https://zapier.com/shared/d6ffa07816b9c467e1fdf19a1231c11bc1d6468c); then use a second tweet to periodically pick a tweet at random and send out a new tweet as a reminder about the one from the base.
 * Notes:
   * Because the second zap is multi-step, it can't be turned on or shared with a free account.
-  * Initially I was manually entering the range for picking a random number to grab a tweet from the database. I automated this by setting up a "count" field in the database and using a step in the zap to grab that number to use in setting the range to pick the random number from.
+  * Initially I was manually entering the range for picking a random number to grab a tweet from the database. I automated this by setting up a "count" field in the database and using a step in the zap to grab that number to use in setting the range to pick the random number from. (Hat tip to [@joshkimber](https://twitter.com/joshkimber) for a comment that helped me figure this out.)
 
 [**Watch the Inspirational Tweets demo on Loom**]()
 
