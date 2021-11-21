@@ -21,7 +21,7 @@ I did a few projects for this assignment. Since there may be limitations because
 * Why: Creating a way for people to report bugs or make suggestions directly into your repo without them having interact directly with GitHub lowers the barrier to getting feedback on your project.
 * Approach: Use a Google Form to create an [issue template](https://forms.gle/TVhXNm3WJ2cwQiwZ6); then use the responses to populate a GitHub Issue directly in a repository. [Check out the zap](https://zapier.com/shared/4282473c971cd264d37484be90022dbe7e645691).
 
-[**Watch the GitHub Issue Creator demo on Loom**]()
+[**Watch the GitHub Issue Creator demo on Loom**](https://www.loom.com/share/dba7b1e01abd4b3cb1c10fce8067f071)
 
 #### Yo World
 
