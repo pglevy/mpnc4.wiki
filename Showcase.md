@@ -13,7 +13,7 @@ I did a few projects for this assignment. Since there may be limitations because
   * First I created a [zap that drafts an email in Gmail](https://zapier.com/shared/514e263ecf5dd8b7198baf3508ce183c260773ba), but I wanted it to feel like an end-customer service (not a customizable zap), so I created [another version that sends the draft to the creators](https://zapier.com/shared/97e9c30cb140da9893e34ff48ab3a165a4850047) so they can review the content and send the email themselves.
   * I pulled the Google Form into a [one-page website on GitHub](https://pglevy.github.io/mannerly-email/) to make the experience more realistic.
 
-[**Watch the Mannerly-mail demo on Loom**]()
+[**Watch the Mannerly-mail demo on Loom**](https://www.loom.com/share/edd7c24d8fdf4e43a847c111ab978d90)
 
 #### Create GitHub Issues without an account
 
