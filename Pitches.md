@@ -2,6 +2,38 @@ This is where I'll shape a few of the ideas into something more concrete I can b
 
 This approach is inspired by [Shape Up](https://basecamp.com/shapeup), along with a mash-up of the [Lean](https://leanstack.com/lean-canvas) and [Lean UX](https://jeffgothelf.com/blog/leanuxcanvas-v2/) canvases.
 
+## Teen peer tutoring service
+
+### Problem
+
+Because of pandemic, kids at local elementary school have fallen behind in math and need tutoring help. Principal has reached out to my daughter, a sophomore who has been tutoring for a couple years now, about organizing some volunteers to help out.
+
+### Appetite
+
+Whatever I can get done by 12/3.
+
+### Solution
+
+A two-sided "market" to match tutors with students with some help from a student coordinator. The main purpose of the app is to help the student coordinator make useful decisions on how to set up matches, for example, grouping students with similar need or pairing students with tutors who they've met with before and established some rapport.
+
+The situation is still evolving, but we're imaging something like this:
+
+- Teachers identifies student and need.
+- Tutor coordinator recruits volunteer tutors.
+- Tutors sign up and enter availability.
+- Student coordinator matches students with tutors based on who's there on a given day.
+- Tutor captures notes from sessions.
+- Student coordinator validates session.
+
+### Rabbit holes
+
+- Not sure how we're going to validate sessions, but this would be helpful for students to be able to verify volunteer hours.
+
+### No-gos
+
+- Capturing minors' (under 13) personal data.
+
+
 ## Big Picture Portfolio
 
 ### Creator canvas
