@@ -18,7 +18,7 @@ A two-sided "market" to match tutors with students with some help from a student
 
 The situation is still evolving, but we're imaging something like this:
 
-- Teachers identifies student and need.
+- [Teachers identifies student and need](https://codepen.io/pglevy/pen/QWqwNZr).
 - Tutor coordinator recruits volunteer tutors.
 - Tutors sign up and enter availability.
 - Student coordinator matches students with tutors based on who's there on a given day.
