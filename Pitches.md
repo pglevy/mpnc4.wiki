@@ -20,7 +20,7 @@ The situation is still evolving, but we're imaging something like this:
 
 - [Teachers identifies student and need](https://codepen.io/pglevy/pen/QWqwNZr).
 - Tutor coordinator recruits volunteer tutors.
-- Tutors sign up and enter availability.
+- [Tutors sign up and enter availability](https://codepen.io/pglevy/pen/WNZbwWJ).
 - Student coordinator matches students with tutors based on who's there on a given day.
 - Tutor captures notes from sessions.
 - Student coordinator validates session.
