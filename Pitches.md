@@ -10,7 +10,7 @@ Because of pandemic, kids at local elementary school have fallen behind in math 
 
 ### Appetite
 
-Whatever I can get done by 12/3.
+Whatever I can get done by ~~12/3~~ _by the end of course_.
 
 ### Solution
 
