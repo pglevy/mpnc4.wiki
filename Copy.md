@@ -44,6 +44,20 @@ Started exploring automations with @zapier for the @makerpad #nocode course #mpn
 
 ⚡️ Next up is a zap that uses a Google Form to create GitHub issues so people can send feedback without creating an account (Zap: https://tinyurl.com/ae48tbk).
 
+***
+
+Here's a sneak peek of my final project for @makerpad #mpnc4: a tool for coordinators to manage in-person tutoring sessions between high school volunteers and elementary school students in need staying after school…
+
+- Student coordinator captures student needs
+- Tutor coordinator recruits volunteers
+- During after-school sessions, they capture notes and duration
+- Student coordinator validates so tutors can track volunteer hours
+
+Next step is to have daughter beta beta test with current students. Plan is to start after-school sessions after the holiday break.
+
+- App by @glideapps
+- Avatars by robohash.org
+
 ## Slack posts
 Hey #mpnc4! After some soul-searching this weekend, I decided to go with GitHub as my platform to #buildinpublic. (I also like the phrase Ben used in the live session the other day... Maybe we can start using #dirtymiddle to describe this approach?) Anyway, I've started capturing some ideas, pitches, reflections, and other content there. [Check it out if you're interested](https://github.com/pglevy/mpnc4/wiki). As you'll see, there's _no code_ in my repo!
 
